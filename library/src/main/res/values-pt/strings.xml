@@ -3,4 +3,6 @@
     <string name="app_unlicensed">Este app não está licenciado</string>
     <string name="app_unlicensed_description">Este aplicativo não está licenciado nem é válido. Baixe o app de uma fonte confiável.</string>
     <string name="app_unlicensed_close">Fechar</string>
+    <string name="unauthorized_app_found">A licença é inválida porque encontramos o app %1$s instalado no seu dispositivo.</string>
+    <string name="unauthorized_app_blocked">A licença é inválida porque você usou um app não autorizado, como o Lucky Patcher. Reinstale o app depois de desinstalar completamente o app não autorizado.</string>
 </resources>
